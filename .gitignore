@@ -1,9 +1,4 @@
-data/raw/*
-!data/raw/.gitkeep
-
-data/raw/A/*
-data/raw/B/*
-data/raw/C/*
-!data/raw/**/.gitkeep
-
+data/raw/**/*.wav
+data/raw/**/*.mp3
 data/processed/**/*.wav
+.DS_Store

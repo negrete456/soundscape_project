@@ -23,9 +23,9 @@ Este proyecto documenta una mini campaña de monitoreo acústico realizada en un
   - Punto B: Sector más al norte de los medidos del parque, a pocos metros de la entrada del mismo frente a Avenida los Robles.
   - Punto C: Sector más al sur de los tres puntos medidos del parque, frente a un humedal en un camino poco transitado, más alejado se encuentra un colegio.
 
-- Duración por punto: 20 minutos
+- Duración por punto: Punto A: 50 minutos, Punto B y C: 40 minutos cada uno.
 - Período: Lunes a las 17:30
-- Total de audio: 3 puntos × 20 minutos = 60 minutos de audio
+- Total de audio: 5 audios × 20 minutos  + 1 audio x 30 minutos = 130 minutos de audio
 
 > **Nota:** se grabó en los 3 puntos a tiempos similares, para controlar la variable "momento del día". Esto permite comparar A/B/C directamente entre sí, pero no permite saber si las diferencias se mantienen en otros momentos del día.
 
@@ -44,7 +44,7 @@ Este proyecto documenta una mini campaña de monitoreo acústico realizada en un
 - **Canales:** estéreo (configuración de micrófono XY)
 - **Ganancia:** 75
 - **Criterio de ganancia:** se buscó un nivel intermedio entre los lugares más silenciosos y los más ruidosos, de modo que una misma ganancia sirviera para los tres puntos.
-- **Duración de grabación:** 20 minutos por punto
+- **Duración de grabación:** 5 grabaciones de 20 minutos y una de 30 minutos, 2 grabaciones por punto.
 - **Fecha de grabación:** Lunes 7 de septiembre
 
 ## 5. Organización del proyecto
