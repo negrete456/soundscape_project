@@ -1,6 +1,7 @@
 # Mini campaña de monitoreo acústico
 
-Este proyecto documenta una mini campaña de monitoreo acústico realizada en un parque Santa Inés, donde se grabo simultáneamente en tres puntos distintos para explorar si el paisaje sonoro varía según la ubicación. El objetivo es transformar esas grabaciones en un conjunto de datos organizado, trazable y analizable.
+Este proyecto documenta una mini campaña de monitoreo acústico realizada en parque Santa Inés, donde se grabo en tres puntos distintos para explorar si el paisaje sonoro varía según la ubicación. El objetivo es transformar esas grabaciones en un conjunto de datos organizado, trazable y analizable.
+
 
 ## 1. Pregunta
 
@@ -15,6 +16,7 @@ Este proyecto documenta una mini campaña de monitoreo acústico realizada en un
   - Biofonía: aves, otros sonidos de fauna.
   - Geofonía: viento y árboles.
   - Antropofonía: tráfico vehicular y personas caminando.
+
 
 ## 3. Diseño de muestreo
 
@@ -65,3 +67,25 @@ soundscape_project/
 │
 └── README.md
 ```
+
+## 6. Etiquetado de los segmentos
+
+Se etiquetaron manualmente todos los segmentos de 1 minuto obtenidos en la segmentación (5 por audio original, 30 en total, 10 por punto, revisar notebook sección 3). No se segmentó el audio completo: de cada grabación se usaron solo los primeros 5 minutos posteirores a los primeros 10 segundos, que se descartaron por posibles ruidos de inicio de grabación.
+
+### Variables
+
+| Variable | Valores |
+|---|---|
+| `segment_id` | Nombre del segmento, igual al del archivo |
+| `point` | A, B o C |
+| `dominant_source` | biophony / geophony / anthropophony / none |
+| `biophony` | birds / insects / amphibians / mixed / none |
+| `geophony` | wind / rain / water / none |
+| `anthropophony` | traffic / airplane / voices / machinery / none |
+| `quality` | good / wind / clipping / other |
+| `comments` | Texto libre |
+
+
+## Declaración: Uso de inteligencia artificial
+
+Se utilizó Claude (Anthropic) como apoyo en este proyecto para: escribir y corregir el código del notebook y mejorar la redacción. Las grabaciones, el etiquetado de los segmentos, las observaciones sobre los puntos y las conclusiones fueron realizados por el grupo.

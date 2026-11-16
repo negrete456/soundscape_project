@@ -1,0 +1,31 @@
+segment_id,point,dominant_source,biophony,geophony,anthropophony,quality,comments
+PuntoA_5_40PM_20_mins_7SEPTo_seg01,A,anthropophony,birds,wind,traffic / voices,good,Various voices / Laughter / Baby cry / Distant traffic noise / Swing squeal
+PuntoA_5_40PM_20_mins_7SEPTo_seg02,A,anthropophony,birds,wind,traffic / voices,good,Strong wind / People talking / Baby cry / Traffic noise
+PuntoA_5_40PM_20_mins_7SEPTo_seg03,A,biophony,birds,wind,traffic / voices,good,Various birds / Distant traffic noise / Distant voices / Baby cry / Laughter
+PuntoA_5_40PM_20_mins_7SEPTo_seg04,A,anthropophony,birds,wind,traffic / voices,good,Various distant birds / Close voices / Laughter / Distant traffic noise
+PuntoA_5_40PM_20_mins_7SEPTo_seg05,A,anthropophony,birds,wind,traffic / voices,good,Traffic noise / Whistles / Laughter / Brake squeal
+PuntoA_5_PM_30_mins_7SEPTo_seg01,A,anthropophony,none,wind,traffic,good,Traffic noise / Brake squeal
+PuntoA_5_PM_30_mins_7SEPTo_seg02,A,anthropophony,birds,wind,traffic,good,Footsteps on leaves / Traffic noise / Tascam button sounds (last seconds)
+PuntoA_5_PM_30_mins_7SEPTo_seg03,A,anthropophony,birds,wind,traffic,good,Traffic noise / Footsteps on leaves
+PuntoA_5_PM_30_mins_7SEPTo_seg04,A,anthropophony,birds,wind,traffic / voices,good,Traffic noise / Laughter
+PuntoA_5_PM_30_mins_7SEPTo_seg05,A,anthropophony,birds,wind,traffic / voices,good,Traffic noise / People talking / Footsteps on leaves
+PuntoB_5_45_PM_20_mins_7SEPTo_seg01,B,anthropophony,birds,wind,traffic / voices,good,Various birds / Strong wind / Traffic noise / Voices / Brake squeal / Car horn / Metallic impact / Digital noise
+PuntoB_5_45_PM_20_mins_7SEPTo_seg02,B,anthropophony,birds,wind,traffic / voices,good,Various distant birds / Traffic noise / Brake squeal / Distant voices
+PuntoB_5_45_PM_20_mins_7SEPTo_seg03,B,anthropophony,birds,none,traffic / voices,good,Various distant birds / Traffic noise / Brake squeal / Distant voices / Coughing
+PuntoB_5_45_PM_20_mins_7SEPTo_seg04,B,anthropophony,birds,none,traffic,good,Traffic noise / Brake squeal
+PuntoB_5_45_PM_20_mins_7SEPTo_seg05,B,anthropophony,birds,none,traffic / voices,good,Loud engine / Traffic noise / Voices / Distant laughter / Car door closing
+PuntoB_6_10_PM_20_mins_7SEPTo_seg01,B,anthropophony,birds,none,traffic / voices,good,Distant birds / Traffic noise / Car horns / Brake squeal / Passing woman's voice
+PuntoB_6_10_PM_20_mins_7SEPTo_seg02,B,anthropophony,birds,none,traffic / voices,good,Distant birds / Voices / Traffic noise / Car horn / Car engine starting up / Brake squeal
+PuntoB_6_10_PM_20_mins_7SEPTo_seg03,B,anthropophony,birds,none,traffic,good,Traffic noise / Various car horns / Brake squeal
+PuntoB_6_10_PM_20_mins_7SEPTo_seg04,B,anthropophony,insects,none,traffic / voices,good,Flying insect / Metallic impact noise / Traffic noise / Heavy vehicles / Distant voices
+PuntoB_6_10_PM_20_mins_7SEPTo_seg05,B,anthropophony,none,none,traffic / voices,good,Traffic noise / Car door closing / Distant voices / Metallic impact noise / Heavy vehicle releasing gas
+PuntoC_5_22PM_20_mins_7SEPTo_seg01,C,biophony,birds,none,traffic / voices,good,Various distant birds / Distant traffic noise / Distant voices / Distant laughter / Distant car horn
+PuntoC_5_22PM_20_mins_7SEPTo_seg02,C,biophony,birds,wind,traffic / voices,good,Various distant birds / Rustling / Distant traffic noise / Distant voices
+PuntoC_5_22PM_20_mins_7SEPTo_seg03,C,biophony,birds,wind,traffic / voices,good,Various distant birds / Distant traffic noise / Distant voices
+PuntoC_5_22PM_20_mins_7SEPTo_seg04,C,biophony,birds,wind,traffic / voices,good,Various distant birds / Distant traffic noise / Distant voices
+PuntoC_5_22PM_20_mins_7SEPTo_seg05,C,biophony,birds,wind,voices,good,Rustling
+PuntoC_5_45PM_20_mins_7SEPTo_seg01,C,biophony,birds / insects,wind,music,good,Rustling / Music
+PuntoC_5_45PM_20_mins_7SEPTo_seg02,C,biophony,birds,wind,machinery,good,Rustling / Footsteps on leaves / Backup beeper
+PuntoC_5_45PM_20_mins_7SEPTo_seg03,C,biophony,birds,wind,voices / music,good,Rustling / Music
+PuntoC_5_45PM_20_mins_7SEPTo_seg04,C,biophony,birds,wind,voices,good,Rustling
+PuntoC_5_45PM_20_mins_7SEPTo_seg05,C,biophony,birds,wind,traffic / voices / machinery,good,Rustling / Backup beeper
