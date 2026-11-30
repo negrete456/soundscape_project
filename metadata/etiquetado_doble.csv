@@ -1,0 +1,13 @@
+﻿segment_id,point,observador,dominant_source,quality,biophony,geophony,anthropophony,dominant_source_original,comentario_general,nota_extraccion
+PuntoA_5_40PM_20_mins_7SEPTo_seg01,A,Fernando,anthropophony,good,Birds,Not found,squeal of a swing / Various voices / laughs / baby cry / distant traffic noise,anthropophony,,
+PuntoA_5_40PM_20_mins_7SEPTo_seg01,A,Guido,anthropophony,good,birds,wind,people talking / baby cry / traffic noise / squeal of a swing,antropophony,,Se normalizó 'antropophony' a 'anthropophony' en dominant_source.
+PuntoA_5_40PM_20_mins_7SEPTo_seg02,A,Cristobal,anthropophony,good,birds,strong_wind,voices / baby_cry,anthropophony,,
+PuntoA_5_40PM_20_mins_7SEPTo_seg02,A,Guido,anthropophony,good,birds,wind,people talking / baby cry / traffic noise,antropophony,,Se normalizó 'antropophony' a 'anthropophony' en dominant_source.
+PuntoB_5_45_PM_20_mins_7SEPTo_seg01,B,Cristobal,anthropophony,good,birds,strong_wind,voices / traffic,anthropophony,,
+PuntoB_5_45_PM_20_mins_7SEPTo_seg01,B,Fernando,anthropophony,good,various birds,Not found,Digital noise / traffic noise / Brake squeal / voices / car horn / metalic impact,anthropophony,,
+PuntoB_5_45_PM_20_mins_7SEPTo_seg02,B,Paulo,anthropophony,good,birds,wind,traffic / voices,anthropophony,Brake squealing / Various distant birds / Traffic noise / Distant voices,
+PuntoB_5_45_PM_20_mins_7SEPTo_seg02,B,Guido,anthropophony,good,birds,wind,traffic noise/ brake squealing/ voices,anthropophony,Brake squealing / Various distant birds / Traffic noise / Distant voices,
+PuntoC_5_22PM_20_mins_7SEPTo_seg01,C,Fernando,biophony,good,Various distant birds,Not found,Distant traffic noise / distant laughs / distant car horn,biophony,Various distant birds / Distant traffic noise / Distant voices / Distant car horn,
+PuntoC_5_22PM_20_mins_7SEPTo_seg01,C,Paulo,biophony,good,birds,none,traffic / voices,biophony,Various distant birds / Distant traffic noise / Distant voices / Distant car horn,
+PuntoC_5_22PM_20_mins_7SEPTo_seg02,C,Cristobal,biophony,good,birds,wind / rustle,none,biophony,Various distant birds / Distant traffic noise / Distant voices,
+PuntoC_5_22PM_20_mins_7SEPTo_seg02,C,Paulo,biophony,good,birds,wind,voices / traffic,biophony,Various distant birds / Distant traffic noise / Distant voices,
