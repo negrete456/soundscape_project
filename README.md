@@ -29,7 +29,6 @@ Este proyecto documenta una mini campaña de monitoreo acústico realizada en pa
 - Período: Lunes a las 17:30
 - Total de audio: 5 audios × 20 minutos  + 1 audio x 30 minutos = 130 minutos de audio
 
-> **Nota:** se grabó en los 3 puntos a tiempos similares, para controlar la variable "momento del día". Esto permite comparar A/B/C directamente entre sí, pero no permite saber si las diferencias se mantienen en otros momentos del día.
 
 ## 4. Configuración de los equipos
 
