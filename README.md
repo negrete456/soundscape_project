@@ -56,6 +56,8 @@ soundscape_project/
 │   ├── raw/
 │   └── processed/
 │
+├── docs/
+│
 ├── metadata/
 │
 ├── notebooks/
@@ -98,9 +100,7 @@ Para reproducir el análisis:
 4. Abrir `notebooks/analisis_paisaje.ipynb`.
 5. Ejecutar las celdas en orden.
 
-Los archivos originales se mantienen sin modificaciones
-en `data/raw/`. Los segmentos procesados se guardan en
-`data/processed/` y las figuras generadas en `figures/`.
+Los archivos originales se mantienen sin modificaciones en `data/raw/`. Los segmentos procesados se guardan en `data/processed/`, las figuras generadas en `figures/` y una síntesis del estudio en formato PDF en `docs/`.
 
 ## Declaración: Uso de inteligencia artificial
 
